@@ -2,6 +2,10 @@
 ---
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:1B3A5C,100:B4461E&height=180&section=header&text=Jeong%20Yeonju&fontSize=50&fontColor=F7F5F0&desc=RAG%20·%20Multi-Agent%20·%20LLM%20Evaluation&descSize=18&descAlignY=75) 
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=B4461E&center=true&vCenter=true&width=600&lines=How+do+we+know+the+answer+is+right%3F;RAG+%C2%B7+Multi-Agent+%C2%B7+LLM+Evaluation" />
+</p>
+
 ### 🔍 Projects
 
 | 프로젝트 | 한 줄 소개 | 내 역할 | 성과 |
@@ -13,7 +17,15 @@
 ---
 
 ### 🛠 Tech Stack
-`Python` `PyTorch` `LangGraph` `LangChain` `ChromaDB` `vLLM` `Ollama` `FastAPI` `Streamlit` `MLflow` `Whisper` `XGBoost` `SHAP`
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
 
 ### 🏆 Awards
 - 2026 TAVE 심화컨퍼런스 우수상
@@ -26,5 +38,6 @@ ADsP · 빅데이터분석기사 필기 · 정보처리기사 필기
 
 ---
 
-📫 [이메일 주소]
-- jyj3854@gmail.com
+📫 [연락처]
+<a href="mailto:[jyj3854@gmail.com]"><img src="https://img.shields.io/badge/Email-B4461E?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="[https://ludicrous-calendula-ed5.notion.site/2d0d9acbf8c080cfb85fc5f92d7f540b?pvs=74]"><img src="https://img.shields.io/badge/Portfolio-1B3A5C?style=flat-square&logo=notion&logoColor=white"/></a>
