@@ -1,10 +1,6 @@
-
 ---
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:1B3A5C,100:B4461E&height=180&section=header&text=Jeong%20Yeonju&fontSize=50&fontColor=F7F5F0&desc=RAG%20·%20Multi-Agent%20·%20LLM%20Evaluation&descSize=18&descAlignY=75) 
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=B4461E&center=true&vCenter=true&width=600&lines=How+do+we+know+the+answer+is+right%3F;RAG+%C2%B7+Multi-Agent+%C2%B7+LLM+Evaluation" />
-</p>
 
 ### 🔍 Projects
 
